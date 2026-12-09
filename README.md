@@ -14,7 +14,7 @@ The duck starts every episode unconvinced. It leaves when it has seen the number
 
 ### Latest episode
 
-<a href="https://www.youtube.com/@VakVakDebug"><img src="assets/ep01.jpg" width="440" align="right" alt="Episode 1 cold open: an export stuck at 99%, EXPORT FAILED, the duck on the desk and Leo at 2:47 AM."></a>
+<a href="https://www.youtube.com/@VakVakDebug"><img src="assets/ep01.jpg" width="440" align="right" alt="Episode 1 thumbnail: Leo in shock next to 11 GB FOR 1 MINUTE?!, an export bar stuck at 99% with EXPORT FAILED, and the unimpressed duck."></a>
 
 **Path 1 · Episode 1 — What Is a Video?**
 
@@ -24,6 +24,17 @@ and one raw minute of 1080p turned out to be about 11 GB.
 `frames × pixels × time` · `fps` · `ffmpeg`
 
 <br clear="right">
+
+### Do the homework
+
+Every episode ends with a path card. The exercises, and a checker, live in [**kaput**](https://github.com/eneskocdev/kaput):
+
+```console
+$ git clone https://github.com/eneskocdev/kaput && cd kaput
+$ bash check.sh path-1/episode-01
+```
+
+Ray never deleted anything.
 
 ### How an episode works
 
